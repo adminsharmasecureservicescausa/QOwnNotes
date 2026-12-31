@@ -1,16 +1,6 @@
 name: Build QOwnNotes
 
-on:
-  push:
-    branches-ignore:
-      - master
-    tags-ignore:
-      - '*'
-  pull_request:
-  workflow_dispatch:
-#  schedule:
-#    - cron: "0 0 */3 * *"
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: src
