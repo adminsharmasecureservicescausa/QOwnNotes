@@ -1,9 +1,5 @@
 name: Build and Deploy Webpage
-on:
-  push:
-    branches: [ develop ]
-  workflow_dispatch:
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: webpage
