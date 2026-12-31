@@ -1,13 +1,6 @@
 name: Build and Release QOwnNotes
 
-on:
-  push:
-    branches:
-      - master
-#      - develop
-    tags-ignore:
-      - '*'
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: src
