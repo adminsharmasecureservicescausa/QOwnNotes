@@ -1,8 +1,5 @@
 name: Build Webpage
-on:
-  pull_request:
-    branches: [ develop ]
-
+on: workflow_dispatch
 defaults:
   run:
     working-directory: webpage
